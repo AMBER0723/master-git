@@ -1,0 +1,66 @@
+{
+  "profile": {
+    "name": "Amber Shaikh",
+    "headline": "Software Engineer",
+    "email": "ambershaikh74@gmail.com",
+    "aboutLead": "Software Engineer,",
+    "about": "building backend services, API integrations and containerized systems across ERP, CRM and e-commerce platforms.",
+    "metaDescription": "Software Engineer specializing in Node.js, Node-RED, GraphQL (Hasura), Docker and enterprise integrations."
+  },
+  "links": {
+    "github": "https://github.com/AMBER0723",
+    "linkedin": "https://www.linkedin.com/in/amber-s-a55b73204",
+    "x": "https://x.com/ambersha1kh",
+    "leetcode": "https://leetcode.com/u/ambershaikh74",
+    "resume": "/resume.pdf",
+    "calendar": ""
+  },
+  "leetcode": {
+    "username": "ambershaikh74",
+    "solved": "90+",
+    "badges": [
+      { "label": "1", "sub": "st" }, { "label": "2", "sub": "nd" }, { "label": "3", "sub": "rd" },
+      { "label": "4", "sub": "th" }, { "label": "5", "sub": "th" }
+    ]
+  },
+  "experience": [
+    {
+      "company": "Greytrix India Pvt. Ltd.", "logo": "", "role": "Software Engineer", "period": "Jan 2026 - Present",
+      "description": "Design and deliver **API-driven integration workflows in Node-RED** connecting ERP, CRM and e-commerce systems. Built bi-directional integrations: **TechPOS → Sage X3, WooCommerce ↔ Sage X3, Shopify ↔ Sage X3, HubSpot → Sage Intacct**. Wrote **GraphQL queries and mutations with Hasura on PostgreSQL**, containerized services with **Docker Compose**, and shipped an **Excel export service on Azure Functions**."
+    },
+    { "company": "Youth India Foundation", "logo": "", "role": "Web Developer Intern", "period": "2023", "description": "" },
+    { "company": "Bharat Intern", "logo": "", "role": "Frontend Intern", "period": "2023", "description": "" },
+    { "company": "BS Solar", "logo": "", "role": "Web Developer Intern", "period": "2023", "description": "" }
+  ],
+  "skills": [
+    { "group": "Languages", "items": ["JavaScript (ES6+)", "TypeScript", "C++", "Bash"] },
+    { "group": "Backend & APIs", "items": ["Node.js", "Express", "REST", "GraphQL", "Hasura", "Node-RED"] },
+    { "group": "Databases", "items": ["PostgreSQL", "MongoDB", "MySQL"] },
+    { "group": "DevOps & Cloud", "items": ["Docker", "Docker Compose", "Git", "GitHub Actions", "Azure Functions", "AWS"] },
+    { "group": "Frontend", "items": ["React", "Tailwind CSS", "HTML", "CSS"] }
+  ],
+  "projects": [
+    {
+      "title": "Excel Export Service", "period": "2026",
+      "description": "Serverless service that exports Hasura GraphQL data to Excel, supporting single- and multi-sheet workbooks with Base64-encoded delivery.",
+      "tags": ["Node.js", "Azure Functions", "ExcelJS", "Hasura", "GraphQL"], "links": []
+    },
+    {
+      "title": "TowerKudos", "period": "2025",
+      "description": "Full-stack social platform with a real-time feed, leaderboard and anonymous confession room.",
+      "tags": ["React", "TypeScript", "Vite", "Supabase", "Tailwind CSS", "React Router"],
+      "links": [{ "label": "Live", "href": "" }, { "label": "Source", "href": "" }]
+    },
+    {
+      "title": "Freelancing Platform", "period": "2025",
+      "description": "Responsive freelancing marketplace front end.",
+      "tags": ["React", "Aceternity UI"],
+      "links": [{ "label": "Live", "href": "" }, { "label": "Source", "href": "" }]
+    }
+  ],
+  "education": [
+    { "school": "Pillai College", "degree": "B.Sc. Computer Science", "year": "2023", "score": "CGPA 8.43" }
+  ],
+  "posts": [],
+  "contact": { "blurb": "Want to chat? Reach out by email or connect with me on LinkedIn. Happy to talk about roles, integrations, or anything you're building." }
+}
